@@ -122,4 +122,4 @@ Using this callback you can get all the event related to RTC connection.
   //Data is JSON it contain event and status
   };
 ```
-## [List of event and status ](https://github.com/murugancmi/nari/wiki/browserevents)
+## [List of event and status ](https://github.com/murugancmi/nari/wiki/browserstatus)
