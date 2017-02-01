@@ -46,7 +46,7 @@ Using this syntax you can make Video call
   telecmi.videoCall('remoteuser');
   //using this syntax you can make video call
 ```
-## Media Method
+## Media Method's
 **localstream**
 
 Using this syntax you can get localstream
@@ -103,8 +103,27 @@ Using this syntax you can Pause and Play your Camera
   telecmi.videotonggle();
   //When you call this method first time it will Pause Camera ,if you call second time it will resume you camera.
 ```
+## Data Channel Method's
+**onMSG**
+
+Using this syntax you can receive message
+```javascript
+  telecmi.onMSG=function(data)
+  {
+  //data message 
+  }
+```
+
+**sendMSG**
+
+Using this syntax you can send message
+```javascript
+  telecmi.sendMSG({name:'murugan',age:26})
+```
 
 ## Event Handler
+
+
 **onFire**
 
 Using this callback you can get all the event related to Websocket Socket.
@@ -119,6 +138,15 @@ Using this callback you can get all the event related to Websocket Socket.
 Using this callback you can get all the event related to RTC connection.
 ```javascript
   telecmi.onRTC=function(data){
+  //Data is JSON it contain event and status
+  };
+```
+
+**onChannel**
+
+Using this callback you can get all the event related to Datachannel connection.
+```javascript
+  telecmi.onChannel=function(data){
   //Data is JSON it contain event and status
   };
 ```
