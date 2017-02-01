@@ -46,6 +46,14 @@ Using this syntax you can make Video call
   telecmi.videoCall('remoteuser');
   //using this syntax you can make video call
 ```
+**Data Call**
+
+Using this syntax you can make data channel
+```javascript
+  telecmi.dataCall('remoteuser');
+  //using this syntax you can make data cmiChannel
+```
+
 ## Media Method's
 **localstream**
 
