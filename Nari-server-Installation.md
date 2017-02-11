@@ -46,25 +46,28 @@ redis-server
 #### Linux Platform
 Start Nari signalling server
 ```shell
-    tar  xvzf nari-server.tar.gz
-    cd nari-server
-    npm install
+tar  xvzf nari-server.tar.gz
+cd nari-server
+npm install
 ```
 Edit cfg.js to replace your reds ip and port
+
 ```shell
 vi route/cfg.js
 ```
 Change redis_ip and redis_port then save cfg.js
 
 Time to start your Signalling server
+
 ```shell
-     node server.js
+node server.js
 ```
 
 Run in production 
+
 ```shell
-   npm install -g pm2
-   pm2 start server --name=nari
+npm install -g pm2
+pm2 start server --name=nari
 ```
 
 
