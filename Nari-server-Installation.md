@@ -56,7 +56,7 @@ vi route/cfg.js
 ```
 Change redis_ip and redis_port then save cfg.js
 
-Time ti start your Signalling server
+Time to start your Signalling server
 ```shell
      node server.js
 ```
