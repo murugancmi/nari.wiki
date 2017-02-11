@@ -54,7 +54,7 @@ Edit cfg.js to replace your reds ip and port
 ```shell
 vi route/cfg.js
 ```
-Change redis_ip and redis_port and save cfg.js
+Change redis_ip and redis_port then save cfg.js
 
 Time ti start your Signalling server
 ```shell
