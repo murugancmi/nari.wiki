@@ -69,7 +69,7 @@ Using this syntax you can get localstream
 Using this syntax you can get remotestream
 ```javascript
   telecmi.onremotestream=function(stream){
-    //stream object contain remotestream
+    //stream.stream object contain remotestream
   };
 ```
 
