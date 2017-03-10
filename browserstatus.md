@@ -13,7 +13,7 @@ Using this callback you can get all the event related to  websocket.
 ```
 ***Example***
 ```javascript
-  telecmi.onFire(data){
+  telecmi.onFire=function(data){
   if(data.event=='register'&& data.status==true){
    //register successfully do your stuff here
      }
@@ -40,7 +40,7 @@ Using this callback you can get all the event related to  RTC(peer connection).
 ```
 ***Example***
 ```javascript
-  telecmi.onRTC(data){
+  telecmi.onRTC=function(data){
   if(data.event=='invite'&& data.status==true){
    //register successfully do your stuff here
      }
@@ -71,7 +71,7 @@ Using this callback you can get all the event related to  datachannel.
 ```
 ***Example***
 ```javascript
-  telecmi.onChannel(data){
+  telecmi.onChannel=function(data){
   if(data.event=='open'&& data.status==true){
    //register successfully do your stuff here
      }
