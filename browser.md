@@ -100,7 +100,7 @@ Using this syntax you can hangup your call
 
 Using this syntax you can mute and unmute your mic
 ```javascript
-  telecmi.audiotonggle();
+  telecmi.audiotoggle();
   //When you call this method first time it will mute mic ,if you call second time it will unmute you mic
 ```
 
@@ -108,7 +108,7 @@ Using this syntax you can mute and unmute your mic
 
 Using this syntax you can Pause and Play your Camera
 ```javascript
-  telecmi.videotonggle();
+  telecmi.videotoggle();
   //When you call this method first time it will Pause Camera ,if you call second time it will resume you camera.
 ```
 ## Data Channel Method's
